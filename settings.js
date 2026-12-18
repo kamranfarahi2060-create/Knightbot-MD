@@ -1,9 +1,9 @@
 require('dotenv').config();
 
 const settings = {
-  packname: 'ꜱʜᴏᴛꜰᴀʀᴀʜɪ Bot',
+  packname: 'ꜱʜᴏᴛꜰᴀʀᴀʜɪ ʙᴏᴛ',
   author: '‎',
-  botName: "ꜱʜᴏᴛꜰᴀʀᴀʜɪ Bot",
+  botName: "ꜱʜᴏᴛꜰᴀʀᴀʜɪ ʙᴏᴛ",
   botOwner: '𝑺𝒉𝒐𝒕𝑭𝒂𝒓𝒂𝒉𝒊', // Your name
   ownerNumber: '9370083979X', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
